@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="form-card"><h2>Confirm deletion</h2><p>Delete {{ object }}?</p><p>{{ warning }}</p><form method="post">{% csrf_token %}<div class="actions"><button class="danger">Delete permanently</button><a href="{% url 'patients' %}">Cancel</a></div></form></section>{% endblock %}
